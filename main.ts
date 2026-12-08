@@ -5,3 +5,5 @@ const line =
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
+
+// The plant has spoken, and it kept the receipt.
